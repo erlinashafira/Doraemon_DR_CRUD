@@ -14,7 +14,7 @@ namespace CRUDMahasiswaADO
     public partial class FormMahasiswa : Form
     {
         private readonly SqlConnection conn;
-        private readonly string connectionString = 
+        private readonly string connectionString = "Data Source=erlinaaa\\ERLINASHAFIRA;Initial Catalog=DBAkademikADO;Integrated Security=True";
         public FormMahasiswa()
         {
             InitializeComponent();
