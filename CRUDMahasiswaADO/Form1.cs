@@ -130,7 +130,7 @@ namespace CRUDMahasiswaADO
 
                 string query = @"INSERT INTO Mahasiswa 
                             (NIM, Nama, JenisKelamin, TanggalLahir, Alamat, KodeProdi, TanggalDaftar) 
-                            VALUES,
+                            VALUES
                             (@NIM, @Nama, @JK, @TanggalLahir, @Alamat, @KodeProdi, @TanggalDaftar)";
 
                 SqlCommand cmd = new SqlCommand(query, conn);
