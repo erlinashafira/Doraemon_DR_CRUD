@@ -14,7 +14,7 @@ namespace CRUDMahasiswaADO
     public partial class FormMahasiswa : Form
     {
         private readonly SqlConnection conn;
-        private readonly string connectionString = "Data Source=erlinaaa\\ERLINASHAFIRA;Initial Catalog=DBAkademikADO;Integrated Security=True";
+        private readonly string connectionString = 
         public FormMahasiswa()
         {
             InitializeComponent();
@@ -130,7 +130,7 @@ namespace CRUDMahasiswaADO
 
                 string query = @"INSERT INTO Mahasiswa 
                             (NIM, Nama, JenisKelamin, TanggalLahir, Alamat, KodeProdi, TanggalDaftar) 
-                            VALUES
+                            VALUES,
                             (@NIM, @Nama, @JK, @TanggalLahir, @Alamat, @KodeProdi, @TanggalDaftar)";
 
                 SqlCommand cmd = new SqlCommand(query, conn);
@@ -280,18 +280,7 @@ namespace CRUDMahasiswaADO
         private void FormMahasiswa_Load(object sender, EventArgs e)
         {
 
-            cmbJK.Items.Clear();
-            cmbJK.Items.Add("L");
-            cmbJK.Items.Add("P");
-
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            dataGridView1.MultiSelect = false;
-            dataGridView1.ReadOnly = true;
-            dataGridView1.AllowUserToAddRows = false;
-            dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-
-            dataGridView1.CellClick += dataGridView1_CellClick;
-
+           
         }
     }
 }
